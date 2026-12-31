@@ -1,10 +1,12 @@
 import Link from "next/link";
 import TypewriterHeadline from "./components/TypewriterHeadline";
+import Snowfall from "./components/Snowfall";
 
 export default function HomePage() {
   return (
     <main>
       <section className="hero wrap">
+        <Snowfall />
         <p className="eyebrow">INDEPENDENT DIGITAL STUDIO · INDIA</p>
         <TypewriterHeadline />
         <p className="lead">
