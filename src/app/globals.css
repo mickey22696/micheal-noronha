@@ -185,3 +185,17 @@ h1 span{color:var(--red)}
   .onboard-card{padding:18px 14px}
   .option{font-size:12px;padding:12px}
 }
+
+
+/* New Year snowfall — homepage hero only */
+.hero{position:relative;isolation:isolate;overflow:hidden}
+.hero-snow{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;user-select:none}
+.hero> :not(.hero-snow){position:relative;z-index:1}
+.snowflake{position:absolute;top:-10%;display:block;color:#8fc9f4;font-family:serif;line-height:1;text-shadow:0 0 9px rgba(93,174,235,.45);will-change:top,transform;animation:snowfall linear infinite}
+@keyframes snowfall{
+  0%{top:-10%;transform:translate3d(0,0,0) rotate(0deg)}
+  100%{top:110%;transform:translate3d(42px,0,0) rotate(360deg)}
+}
+@media(prefers-reduced-motion:reduce){
+  .snowflake{animation:none;top:18%;opacity:.12!important}
+}
