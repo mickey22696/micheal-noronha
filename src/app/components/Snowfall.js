@@ -1,4 +1,4 @@
-"const flakes = Array.from({ length: 30}, (_, index) => ({
+const flakes = Array.from({ length: 30 }, (_, index) => ({
   id: index,
   glyph: ["❄", "❅", "❆"][index % 3],
   left: (index * 37 + 11) % 100,
@@ -10,10 +10,10 @@
 
 export default function Snowfall() {
   return (
-    <div className=\"hero-snow\" aria-hidden=\"true\">
+    <div className="hero-snow" aria-hidden="true">
       {flakes.map((flake) => (
         <span
-          className=\"snowflake\"
+          className="snowflake"
           key={flake.id}
           style={{
             left: `${flake.left}%`,
