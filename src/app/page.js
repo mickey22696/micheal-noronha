@@ -5,15 +5,20 @@ export default function HomePage() {
   return (
     <main>
       <section className="hero wrap">
-        <div className="new-year-banner" role="img" aria-label="Happy New Year 2027">
-          <span className="new-year-spark new-year-spark-left" aria-hidden="true">✦</span>
+        <aside className="new-year-banner" aria-label="Happy New Year 2027">
+          <span className="new-year-orbit new-year-orbit-one" aria-hidden="true" />
+          <span className="new-year-orbit new-year-orbit-two" aria-hidden="true" />
           <div className="new-year-copy">
-            <span className="new-year-kicker">A FRESH START</span>
-            <strong>HAPPY NEW YEAR <em>2027</em></strong>
-            <span className="new-year-subtitle">A new chapter begins.</span>
+            <span className="new-year-kicker"><i /> A NEW CHAPTER BEGINS</span>
+            <strong>HAPPY NEW YEAR</strong>
+            <span className="new-year-subtitle">Wishing you a year of bold ideas and bright beginnings.</span>
           </div>
-          <span className="new-year-spark new-year-spark-right" aria-hidden="true">✧</span>
-        </div>
+          <div className="new-year-year" aria-hidden="true">
+            <span>20</span><b>27</b>
+          </div>
+          <span className="new-year-glint new-year-glint-one" aria-hidden="true">✦</span>
+          <span className="new-year-glint new-year-glint-two" aria-hidden="true">✧</span>
+        </aside>
         <p className="eyebrow">INDEPENDENT DIGITAL STUDIO · INDIA</p>
         <TypewriterHeadline />
         <p className="lead">
