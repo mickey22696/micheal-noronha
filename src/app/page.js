@@ -1,12 +1,19 @@
 import Link from "next/link";
 import TypewriterHeadline from "./components/TypewriterHeadline";
-import Snowfall from "./components/Snowfall";
 
 export default function HomePage() {
   return (
     <main>
       <section className="hero wrap">
-        <Snowfall />
+        <div className="new-year-banner" role="img" aria-label="Happy New Year 2027">
+          <span className="new-year-spark new-year-spark-left" aria-hidden="true">✦</span>
+          <div className="new-year-copy">
+            <span className="new-year-kicker">A FRESH START</span>
+            <strong>HAPPY NEW YEAR <em>2027</em></strong>
+            <span className="new-year-subtitle">A new chapter begins.</span>
+          </div>
+          <span className="new-year-spark new-year-spark-right" aria-hidden="true">✧</span>
+        </div>
         <p className="eyebrow">INDEPENDENT DIGITAL STUDIO · INDIA</p>
         <TypewriterHeadline />
         <p className="lead">
