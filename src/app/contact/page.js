@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 export const metadata = { title: "Contact" };
 
 export default function ContactPage() {
@@ -14,8 +12,7 @@ export default function ContactPage() {
         <div className="contact-panel">
           <p className="eyebrow">START A CONVERSATION</p>
           <h2>Tell me what you&apos;re building.</h2>
-          <p>Get in touch directly to discuss your requirements, ask a question or explore how we can work together.</p>
-          <a className="btn primary" href="mailto:hello@michealnoronha.com">Email me ↗</a>
+          <p>For project enquiries, collaborations and general questions, please reach out directly.</p>
         </div>
       </section>
     </main>
