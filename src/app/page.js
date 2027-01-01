@@ -6,18 +6,18 @@ export default function HomePage() {
     <main>
       <section className="hero wrap">
         <aside className="new-year-banner" aria-label="Happy New Year 2027">
-          <span className="new-year-orbit new-year-orbit-one" aria-hidden="true" />
-          <span className="new-year-orbit new-year-orbit-two" aria-hidden="true" />
+          <span className="new-year-halo" aria-hidden="true" />
+          <span className="new-year-spark new-year-spark-one" aria-hidden="true">✦</span>
+          <span className="new-year-spark new-year-spark-two" aria-hidden="true">✧</span>
+          <span className="new-year-spark new-year-spark-three" aria-hidden="true">✳</span>
           <div className="new-year-copy">
-            <span className="new-year-kicker"><i /> A NEW CHAPTER BEGINS</span>
-            <strong>HAPPY NEW YEAR</strong>
-            <span className="new-year-subtitle">Wishing you a year of bold ideas and bright beginnings.</span>
+            <span className="new-year-kicker"><i /> A FRESH YEAR. A BOLDER OUTLOOK.</span>
+            <strong>Make it <em>remarkable.</em></strong>
+            <span className="new-year-subtitle">Wishing you clarity, courage and new possibilities in 2027.</span>
+            <span className="new-year-signoff">HAPPY NEW YEAR <b>— 2027</b></span>
           </div>
-          <div className="new-year-year" aria-hidden="true">
-            <span>20</span><b>27</b>
-          </div>
-          <span className="new-year-glint new-year-glint-one" aria-hidden="true">✦</span>
-          <span className="new-year-glint new-year-glint-two" aria-hidden="true">✧</span>
+          <div className="new-year-year" aria-hidden="true"><span>TWENTY</span><b>27</b><i>✦</i></div>
+          <span className="new-year-banner-index" aria-hidden="true">01 / 365</span>
         </aside>
         <p className="eyebrow">INDEPENDENT DIGITAL STUDIO · INDIA</p>
         <TypewriterHeadline />
