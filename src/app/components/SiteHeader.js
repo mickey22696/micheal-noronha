@@ -9,6 +9,7 @@ const links = [
   ["Who I help", "/who-we-help/"],
   ["Approach", "/approach/"],
   ["About", "/about/"],
+  ["MICNORO", "/micnoro/"],
   ["Contact", "/contact/"]
 ];
 
