@@ -248,3 +248,40 @@ h1 span{color:var(--red)}
   .new-year-year b{font-size:33px}
 }
 @media(prefers-reduced-motion:reduce){.new-year-spark,.new-year-halo,.new-year-year,.new-year-banner::before{animation:none}}
+
+
+/* Dedicated MICNORO creator page */
+.micnoro-hero{position:relative;isolation:isolate;overflow:hidden;padding-top:105px;padding-bottom:92px;min-height:590px}
+.micnoro-wordmark{font:800 clamp(48px,10vw,112px)/.9 Manrope,sans-serif;letter-spacing:-.09em;margin:22px 0 32px;color:#111}
+.micnoro-wordmark span{font:600 12px Manrope,sans-serif;letter-spacing:0;vertical-align:top;margin-left:8px;color:var(--red)}
+.micnoro-hero h1{font-size:clamp(48px,7vw,82px);line-height:.98;margin:0 0 24px}
+.micnoro-hero h1 em{font-style:normal;color:var(--red)}
+.micnoro-lead{max-width:570px;font-size:17px;line-height:1.75;color:#666}
+.micnoro-orbit{position:absolute;z-index:-1;right:4%;top:80px;width:290px;height:290px;border:1px solid rgba(227,38,54,.12);border-radius:50%;display:grid;place-items:center;transform:rotate(-18deg)}
+.micnoro-orbit:before,.micnoro-orbit:after{content:"";position:absolute;inset:25px;border:1px solid rgba(20,20,20,.08);border-radius:50%;transform:scaleX(.7) rotate(50deg)}
+.micnoro-orbit:after{inset:55px;transform:scaleX(.85) rotate(-35deg);border-color:rgba(227,38,54,.16)}
+.micnoro-orbit span{font:800 74px Manrope,sans-serif;letter-spacing:-8px;color:rgba(227,38,54,.09)}
+.micnoro-meta{display:flex;align-items:center;gap:13px;margin-top:65px;font-size:9px;font-weight:700;letter-spacing:1.6px;color:#999}
+.micnoro-meta i{width:4px;height:4px;background:var(--red);border-radius:50%}
+.micnoro-dark{background:#101010;color:white;padding:86px 0}
+.micnoro-content h2,.micnoro-partners h2{font:800 clamp(38px,6vw,65px)/1.04 Manrope,sans-serif;letter-spacing:-2.5px;margin:16px 0 42px}
+.micnoro-topics{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.micnoro-topics article{border-top:1px solid #454545;padding:20px 0}
+.micnoro-topics b{font-size:10px;letter-spacing:1px;color:var(--red)}
+.micnoro-topics h3{font-size:22px;letter-spacing:-.7px}
+.micnoro-topics p,.micnoro-partners>p:not(.eyebrow){max-width:330px;font-size:14px;line-height:1.75;color:#999}
+.micnoro-partners{padding-top:90px;padding-bottom:100px}
+.micnoro-partners h2{margin-bottom:20px}
+.micnoro-partners>p:not(.eyebrow){color:#666;margin-bottom:28px}
+@media(max-width:760px){
+ .micnoro-hero{padding-top:70px;padding-bottom:65px;min-height:0}
+ .micnoro-orbit{right:-125px;top:40px;width:250px;height:250px;opacity:.7}
+ .micnoro-wordmark{font-size:clamp(48px,14vw,76px);margin:20px 0 30px}
+ .micnoro-hero h1{font-size:clamp(46px,12vw,65px)}
+ .micnoro-lead{font-size:15px;max-width:440px}
+ .micnoro-meta{margin-top:48px;flex-wrap:wrap;font-size:8px}
+ .micnoro-dark{padding:65px 0}
+ .micnoro-topics{grid-template-columns:1fr;gap:8px}
+ .micnoro-topics article{padding:18px 0}
+ .micnoro-partners{padding-top:68px;padding-bottom:75px}
+}
